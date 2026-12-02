@@ -5,14 +5,30 @@
 Делаю рабочие штуки на C#/.NET: CRM, медсистемы, Telegram-боты с LLM.  
 Параллельно трогаю React / Node, когда надо. Без воды — только то, чем реально пользуюсь.
 
-<p align="center">
-  <a href="https://github.com/Chvakson"><img src="https://img.shields.io/badge/GitHub-Chvakson-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://t.me/Dr_Chvakson"><img src="https://img.shields.io/badge/Telegram-Dr__Chvakson-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="mailto:alexeusrus95@gmail.com"><img src="https://img.shields.io/badge/Email-alexeusrus95%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <br/>
-  <a href="https://stepik.org/users/35731798"><img src="https://img.shields.io/badge/Stepik-куратор%20C%23-3EB7A0?style=for-the-badge" alt="Stepik" /></a>
-  <a href="https://steamcommunity.com/id/Chvakson/"><img src="https://img.shields.io/badge/Steam-Chvakson-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Steam" /></a>
-</p>
+<table>
+  <tr>
+    <td>
+      <a href="https://github.com/Chvakson"><img src="https://img.shields.io/badge/GitHub-Chvakson-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    </td>
+    <td>
+      <a href="https://t.me/Dr_Chvakson"><img src="https://img.shields.io/badge/Telegram-Dr__Chvakson-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="mailto:alexeusrus95@gmail.com"><img src="https://img.shields.io/badge/Email-alexeusrus95%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    </td>
+    <td>
+      <a href="https://stepik.org/users/35731798"><img src="https://img.shields.io/badge/Stepik-куратор%20C%23-3EB7A0?style=for-the-badge" alt="Stepik" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://steamcommunity.com/id/Chvakson/"><img src="https://img.shields.io/badge/Steam-Chvakson-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Steam" /></a>
+    </td>
+    <td></td>
+  </tr>
+</table>
 
 ---
 
