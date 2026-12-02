@@ -36,15 +36,16 @@
 ### Ядро
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,postgres,mongodb,mysql,git&theme=dark" alt="C# .NET JS TS PostgreSQL MongoDB MySQL Git" />
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,kotlin,android,postgres,mongodb,mysql,git&theme=dark" alt="C# .NET JS TS Kotlin Android PostgreSQL MongoDB MySQL Git" />
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Языки** | C#, JavaScript, TypeScript |
+| **Языки** | C#, JavaScript, TypeScript, Kotlin |
 | **.NET** | .NET 8 / Core, ASP.NET MVC, Blazor, EF, LINQ, WPF, WinForms |
-| **Данные** | PostgreSQL, MongoDB, MySQL |
+| **Mobile** | Android (Jetpack Compose) |
+| **Данные** | PostgreSQL, MongoDB, MySQL, Room (SQLite) |
 | **API** | REST, SignalR |
 
 ### В проде / по месту
@@ -81,6 +82,7 @@
 | Репо | О чём |
 | --- | --- |
 | [OnlineShopWebApplication](https://github.com/Chvakson/OnlineShopWebApplication) | ASP.NET MVC + PostgreSQL — интернет-магазин |
+| [GymDiary](https://github.com/Chvakson/GymDiary) | Android-дневник тренировок — Kotlin + Compose + Room |
 | [WeatherApp](https://github.com/Chvakson/WeatherApp) | Погода на ASP.NET Core + WeatherAPI |
 | [ConfigurationManager](https://github.com/Chvakson/ConfigurationManager) | Конфиги + SignalR + SQLite API |
 | [BallGames](https://github.com/Chvakson/BallGames) | WinForms мини-игры с шариками |
