@@ -36,7 +36,7 @@
 ### Ядро
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,kotlin,android,postgres,mongodb,mysql,git&theme=dark" alt="C# .NET JS TS Kotlin Android PostgreSQL MongoDB MySQL Git" />
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,kotlin,androidstudio,postgres,mongodb,mysql,git&theme=dark" alt="C# .NET JS TS Kotlin Android PostgreSQL MongoDB MySQL Git" />
   </a>
 </p>
 
